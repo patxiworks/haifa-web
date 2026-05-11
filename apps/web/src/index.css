@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 20% 97%;
+    --foreground: 20 10% 15%;
+    --card: 30 25% 95%;
+    --card-foreground: 20 10% 15%;
+    --popover: 30 25% 95%;
+    --popover-foreground: 20 10% 15%;
+    --primary: 15 65% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 45% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 35 20% 88%;
+    --muted-foreground: 20 10% 35%;
+    --accent: 42 75% 60%;
+    --accent-foreground: 20 10% 15%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 15 65% 55%;
+    --radius: 0.5rem;
+
+    /* Navigation Colors */
+    --nav-text-light: 0 0% 100%;
+    --nav-text-dark: 20 10% 15%;
+    --nav-active-indicator-light: 15 65% 55%;
+    --nav-active-indicator-dark: 15 65% 55%;
+  }
+
+  .dark {
+    --background: 20 15% 10%;
+    --foreground: 30 10% 95%;
+    --card: 20 15% 12%;
+    --card-foreground: 30 10% 95%;
+    --popover: 20 15% 12%;
+    --popover-foreground: 30 10% 95%;
+    --primary: 15 65% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 45% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 20 10% 20%;
+    --muted-foreground: 30 10% 65%;
+    --accent: 42 75% 60%;
+    --accent-foreground: 20 10% 15%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 20 10% 20%;
+    --input: 20 10% 20%;
+    --ring: 15 65% 55%;
+
+    /* Navigation Colors */
+    --nav-text-light: 0 0% 100%;
+    --nav-text-dark: 30 10% 95%;
+    --nav-active-indicator-light: 15 65% 55%;
+    --nav-active-indicator-dark: 15 65% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", sans-serif;
+    overflow-x: clip;
+    /* Enhanced typography for academic reading */
+    line-height: 1.75;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  p {
+    max-width: 70ch;
+    margin-bottom: 1.5em;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  .herotext {
+    font-family: "Roboto", sans-serif;
+  }
+
+  .for {
+    font-family: "Tangerine", sans-serif;
+    font-weight: 700;
+  }
+
+  .f {
+    font-family: "Tangerine", sans-serif;
+    font-weight: 700;
+    padding-right: 10px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
